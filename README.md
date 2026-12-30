@@ -2,7 +2,7 @@
 
 Horaizen Brain is a project to give small teams a shared record of decisions, commitments and responsibilities that travels with them when they change AI assistants.
 
-**Status** · Design stage. This repository contains the product brief, architecture and first acceptance scenario. Implementation starts with a single organization and a single workflow.
+**Status** · Design stage. The Chief of Staff exercise can be run with Hermes and fictional inputs. The shared commitment service is still proposed. Implementation starts with a single organization and a single workflow.
 
 ## What should it remember?
 
@@ -22,8 +22,13 @@ The first milestone is a handoff between two clients. The second client must ide
 
 ## Start here
 
+For a first session, [set up a Hermes Chief of Staff](docs/hermes-chief-of-staff.md) and grade its answer to a fictional promise. For the first implementation, follow the [handoff test](docs/first-milestone.md). These are separate checks.
+
 | Document | What it covers |
 | --- | --- |
+| [Founding vision](docs/vision.md) | The founder’s working day, delegation and boundaries between company and assistant |
+| [90-day roadmap](docs/roadmap.md) | Learning plan, experiments and criteria for moving forward |
+| [Process discovery and generated views](docs/process-views.md) | How a team could review, customize and publish a proposed view |
 | [Product brief](docs/product.md) | First user, scope and success criteria |
 | [Architecture](docs/architecture.md) | Storage, access and the boundary between the service and its clients |
 | [First milestone](docs/first-milestone.md) | A fictional customer handoff and checks for completion |

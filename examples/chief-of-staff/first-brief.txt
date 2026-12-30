@@ -1,0 +1,6 @@
+Prepare my morning brief from the fictional evidence below. Who is waiting, what can I safely delegate, and what still needs my decision? Include the commitment ID, the next check and what would justify closure. Keep it under 150 words.
+
+C-01 · Rio Example · accountable owner Alex
+E1 · Alex wrote to Rio Example, “I'll tell you when deposits are enabled for your account.”
+E2 · An engineer merged the deposits change.
+No due date was agreed. These are the only available sources.
